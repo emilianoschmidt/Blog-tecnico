@@ -89,4 +89,4 @@ Conclusión
 
 La resolución de este desafío permitió comprobar que los problemas no deben interpretarse como fracasos, sino como oportunidades para mejorar procesos y fortalecer la estrategia digital.
 El uso de un análisis post-mortem, la documentación mediante control de versiones y la aplicación de feedback radicalmente sincero contribuyeron a desarrollar una solución más eficiente para Opal Bags.
-Esta experiencia demuestra que una mentalidad de crecimiento, acompañada por una comunicación clara y basada en datos, constituye una ventaja competitiva para cualquier proyecto digital.
+Esta experiencia demuestra que una mentalidad de crecimiento, acompañada por una comunicación clara y basada en datos, constituye una ventaja competitiva para cualquier proyecto digital
