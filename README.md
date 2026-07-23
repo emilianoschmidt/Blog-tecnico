@@ -4,7 +4,7 @@
 
 Autor: Emiliano Schmidt
 # Mejorando la Recuperación de Carritos Abandonados en Opal Bags: Un Post-Mortem Constructivo y la Importancia de la Comunicación en Entornos Digitales
-Introducción-
+Introducción
 
 En el comercio electrónico, cada carrito abandonado representa una oportunidad de venta perdida. Durante el desarrollo de la estrategia digital para Opal Bags se detectó que una gran cantidad de usuarios agregaban productos al carrito pero no finalizaban la compra.
 Este blog técnico documenta el análisis realizado, las acciones implementadas, los aprendizajes obtenidos y cómo la mentalidad de crecimiento permitió transformar un problema comercial en una oportunidad de mejora continua.
@@ -35,7 +35,7 @@ No existía una estrategia automatizada de email marketing para recordar a los c
 No se contaba con un seguimiento específico de los usuarios que abandonan el proceso de compra, lo que dificultaba identificar en qué etapa ocurría la mayor pérdida y qué acciones podrían optimizarse.
 Como consecuencia, disminuye la tasa de conversión del e-commerce, aumentaba el costo por adquisición de clientes y parte de la inversión realizada en publicidad no lograba traducirse en ventas.
 
-Acciones implementadas (Post-Mortem Constructivo)-
+Acciones implementadas (Post-Mortem Constructivo)
 
 
 Tras analizar el incidente, el equipo realizó una reunión de post-mortem con el objetivo de identificar las causas raíz del problema sin buscar responsables. A partir de ese análisis, se implementaron las siguientes acciones:
