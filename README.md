@@ -24,7 +24,7 @@ Problema
 
 Durante el análisis se identificaron tres grupos principales de causas que explicaban el abandono del carrito:
 
-1. Fricción durante el proceso de compra
+1. Fricción durante el proceso de compra.
 El checkout requería varios pasos para completar la compra.
 Los costos de envío no eran suficientemente claros antes de llegar al pago, generando incertidumbre en los usuarios.
 
