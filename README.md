@@ -81,7 +81,7 @@ Reflexión sobre el Feedback Radicalmente Sincero
 
 Durante la revisión del proyecto apareció una devolución directa: “el problema no es el tráfico; es que el checkout fricciona demasiado y perdemos usuarios antes de iniciar el pago”. Al recibirla, evitamos tomarlo como una crítica personal y lo usamos como disparador para volver a analizar el embudo con datos.
 Así confirmamos que la mayor pérdida ocurría entre el carrito y el inicio del checkout (especialmente en sesiones provenientes de Meta Ads). Con ese foco, priorizamos mejoras concretas en el flujo de compra y en la comunicación: simplificamos el checkout, hicimos más visibles los costos de envío y automatizamos la recuperación de carritos abandonados.
-Aplicar feedback radicalmente sincero permitió mejorar la documentación del proceso y reforzar una cultura de mejora continua basada en evidencia.
+Aplicar feedback radicalmente sincero permitió mejorar la documentación del proceso y reforzar una cultura de mejora continua basada en evidencia
 
 
 Conclusión
